@@ -1,0 +1,1 @@
+Поместите файл google-services.json в android/app/google-services.json
